@@ -95,6 +95,6 @@ li { margin-bottom:8px; }
 .ad-lockup--compacto .ad-mark { width:34px; height:34px; }
 .ad-mark-ad { font-family:'DM Sans',sans-serif; font-weight:800; font-size:38px; letter-spacing:-3px; fill:var(--lk-ad); }
 .ad-lockup-text { display:flex; flex-direction:column; gap:2px; padding-left:10px; border-left:1.5px solid var(--lk-line); line-height:1; }
-.ad-lockup-name { font-weight:800; font-size:17px; letter-spacing:-.4px; color:var(--lk-ink); }
-.ad-lockup-name b { font-weight:800; color:var(--teal); }
-.ad-lockup-sub { font-weight:400; font-size:12px; color:var(--lk-ink); opacity:.8; }
+.ad-lockup-name { font-weight:700; font-size:16px; letter-spacing:-.5px; color:var(--lk-ink); }
+.ad-lockup-name b { font-weight:700; color:var(--teal); }
+.ad-lockup-sub { font-weight:300; font-size:15px; color:var(--lk-ink); opacity:.92; }
