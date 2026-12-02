@@ -37,10 +37,10 @@
   };
 
   var CSS = '.adc{position:fixed;left:16px;right:16px;bottom:16px;z-index:2000;max-width:760px;margin:0 auto;background:#0F1E38;color:#e8eef7;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px 18px;box-shadow:0 12px 40px rgba(0,0,0,.35);font:14px/1.55 "DM Sans",system-ui,sans-serif;display:flex;gap:14px;align-items:center;flex-wrap:wrap}' +
-    '.adc p{margin:0;flex:1 1 320px;color:rgba(255,255,255,.82)}.adc a{color:#00B894}' +
+    '.adc p{margin:0;flex:1 1 320px;color:rgba(255,255,255,.82)}.adc a{color:#0EA5E9}' +
     '.adc-btns{display:flex;gap:8px;flex-wrap:wrap}' +
     '.adc button{font:inherit;font-weight:600;border-radius:8px;padding:9px 16px;cursor:pointer;border:1px solid rgba(255,255,255,.25);background:transparent;color:#fff}' +
-    '.adc button.adc-ok{background:#00B894;border-color:#00B894;color:#04261f}' +
+    '.adc button.adc-ok{background:#0EA5E9;border-color:#0EA5E9;color:#04261f}' +
     '.adc button:focus-visible{outline:2px solid #fff;outline-offset:2px}';
 
   function banner() {

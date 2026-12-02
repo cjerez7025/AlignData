@@ -3,7 +3,7 @@
    Estilos compartidos de las guías (ley-21719-que-es, multas-ley-21719, preparar-empresa-2026)
    y de la página de privacidad.
    ═══════════════════════════════════════════════ */
-:root { --navy:#0F1E38; --teal:#00B894; --teal-ink:#007a63; --blue:#2563EB; --text:#1a202c; --muted:#4a5568; --border:#e2e8f0; }
+:root { --navy:#0B2147; --teal:#0EA5E9; --teal-ink:#0B57C8; --blue:#2563EB; --text:#1a202c; --muted:#4a5568; --border:#e2e8f0; }
 * { box-sizing:border-box; margin:0; padding:0; }
 html { scroll-behavior:smooth; }
 body { background:#fff; color:var(--text); font-family:'DM Sans',sans-serif; font-size:16px; line-height:1.8; }
@@ -14,14 +14,14 @@ a:focus-visible, button:focus-visible { outline:2px solid var(--blue); outline-o
 
 .topbar { background:var(--navy); padding:14px 24px; display:flex; align-items:center; justify-content:space-between; }
 .topbar-logo { color:#fff; font-size:16px; font-weight:600; text-decoration:none; }
-.topbar-logo span { color:var(--teal); }
+.topbar-logo { display:inline-flex; align-items:center; }
 .topbar-back { color:rgba(255,255,255,.75); font-size:13px; text-decoration:none; transition:color .15s; }
 .topbar-back:hover { color:#fff; }
 
 .hero-article { background:var(--navy); padding:56px 24px 64px; text-align:center; }
-.article-tag { display:inline-block; background:rgba(0,184,148,.16); color:#2fe0bb; font-size:11px; font-weight:600; letter-spacing:1.5px; text-transform:uppercase; padding:5px 14px; border-radius:20px; margin-bottom:20px; }
+.article-tag { display:inline-block; background:rgba(14,165,233,.16); color:#7DD3FC; font-size:11px; font-weight:600; letter-spacing:1.5px; text-transform:uppercase; padding:5px 14px; border-radius:20px; margin-bottom:20px; }
 .article-h1 { font-family:'DM Serif Display',serif; font-size:38px; font-weight:400; color:#fff; line-height:1.2; max-width:700px; margin:0 auto 16px; }
-.article-h1 em { color:#2fe0bb; font-style:italic; }
+.article-h1 em { color:#7DD3FC; font-style:italic; }
 .article-meta { font-size:13px; color:rgba(255,255,255,.68); }
 
 .article-body { max-width:720px; margin:0 auto; padding:56px 24px; }
@@ -80,7 +80,7 @@ li { margin-bottom:8px; }
 /* Pie */
 .site-foot { background:#162843; padding:24px; text-align:center; font-size:12.5px; color:rgba(255,255,255,.65); }
 .site-foot a { color:rgba(255,255,255,.85); text-decoration:none; margin:0 10px; }
-.site-foot a:hover { color:#2fe0bb; text-decoration:underline; }
+.site-foot a:hover { color:#7DD3FC; text-decoration:underline; }
 
 @media (max-width:600px) {
   .article-h1 { font-size:27px; }
@@ -88,3 +88,13 @@ li { margin-bottom:8px; }
   .step-card { padding:16px; gap:14px; }
   .sancion-card { flex-direction:column; gap:10px; }
 }
+
+/* Logo AlignData Protect™ (mismo diseño que el sitio principal) */
+.ad-lockup { display:inline-flex; align-items:center; gap:10px; --lk-ink:#fff; --lk-line:rgba(255,255,255,.3); --lk-ad:#60A5FA; }
+.ad-mark { width:40px; height:40px; flex:none; }
+.ad-lockup--compacto .ad-mark { width:34px; height:34px; }
+.ad-mark-ad { font-family:'DM Sans',sans-serif; font-weight:800; font-size:38px; letter-spacing:-3px; fill:var(--lk-ad); }
+.ad-lockup-text { display:flex; flex-direction:column; gap:2px; padding-left:10px; border-left:1.5px solid var(--lk-line); line-height:1; }
+.ad-lockup-name { font-weight:700; font-size:16px; letter-spacing:-.5px; color:var(--lk-ink); }
+.ad-lockup-name b { font-weight:700; color:var(--teal); }
+.ad-lockup-sub { font-weight:300; font-size:15px; color:var(--lk-ink); opacity:.92; }

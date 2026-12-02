@@ -33,13 +33,13 @@
     .ct-form-card { background:#fff; border:1px solid #e2e8f0; border-radius:16px; padding:36px; box-shadow:0 4px 32px rgba(0,0,0,.06); }
     .ct-label { display:block; font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:.8px; color:#4a5568; margin-bottom:6px; }
     .ct-input { width:100%; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px; color:#0F1E38; font-size:14px; padding:11px 14px; font-family:inherit; transition:border-color .15s; }
-    .ct-input:focus { border-color:#00B894; background:#fff; outline:2px solid rgba(0,184,148,.25); outline-offset:0; }
+    .ct-input:focus { border-color:#0EA5E9; background:#fff; outline:2px solid rgba(14,165,233,.25); outline-offset:0; }
     .ct-input::placeholder { color:#718096; }
     .ct-input[aria-invalid="true"] { border-color:#c0392b; }
     textarea.ct-input { resize:vertical; min-height:110px; }
     select.ct-input { appearance:none; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%234a5568' d='M6 8L1 3h10z'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 12px center; padding-right:36px; }
     .ct-info-item { display:flex; align-items:flex-start; gap:14px; margin-bottom:20px; }
-    .ct-info-icon { width:42px; height:42px; border-radius:10px; background:rgba(0,184,148,.1); border:1px solid rgba(0,184,148,.25); display:flex; align-items:center; justify-content:center; color:#007a63; font-size:16px; flex-shrink:0; }
+    .ct-info-icon { width:42px; height:42px; border-radius:10px; background:rgba(14,165,233,.1); border:1px solid rgba(14,165,233,.25); display:flex; align-items:center; justify-content:center; color:#0B57C8; font-size:16px; flex-shrink:0; }
     .ct-info-label { font-size:11px; text-transform:uppercase; letter-spacing:1px; color:#5a6a7c; margin-bottom:3px; }
     .ct-info-val { font-size:14px; color:#0F1E38; font-weight:500; }
     .ct-info-val a { color:inherit; text-decoration:none; }
@@ -47,8 +47,8 @@
     .ct-info-val--soft { font-size:13px; color:#5a6a7c; font-weight:400; }
     .ct-error { color:#b03a2e; font-size:13px; margin-bottom:10px; }
     .ct-consent { display:flex; gap:10px; align-items:flex-start; font-size:12.5px; color:#4a5568; line-height:1.5; }
-    .ct-consent input { margin-top:3px; width:16px; height:16px; flex-shrink:0; accent-color:#00B894; }
-    .ct-consent a { color:#007a63; }
+    .ct-consent input { margin-top:3px; width:16px; height:16px; flex-shrink:0; accent-color:#0EA5E9; }
+    .ct-consent a { color:#0B57C8; }
     .ct-privacy { font-size:12px; color:#5a6a7c; text-align:center; margin-top:10px; }
     .ct-hp { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
     .ct-meet-card { background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:20px; margin-bottom:28px; }
@@ -61,13 +61,13 @@
     .ct-meet-footer { margin-top:14px; padding-top:14px; border-top:1px solid #e2e8f0; display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
     .ct-meet-label { font-size:12px; color:#5a6a7c; }
     .ct-meet-pill { display:inline-flex; align-items:center; gap:5px; background:#fff; border:1px solid #e2e8f0; border-radius:20px; padding:3px 10px; font-size:12px; color:#4a5568; }
-    .ct-meet-avatar { width:18px; height:18px; border-radius:50%; background:#0F1E38; display:flex; align-items:center; justify-content:center; font-size:8px; color:#00B894; font-weight:600; flex-shrink:0; }
+    .ct-meet-avatar { width:18px; height:18px; border-radius:50%; background:#0F1E38; display:flex; align-items:center; justify-content:center; font-size:8px; color:#0EA5E9; font-weight:600; flex-shrink:0; }
     .ct-meet-duration { margin-left:auto; display:inline-flex; align-items:center; gap:5px; font-size:12px; color:#5a6a7c; }
     .ct-meet-info { display:flex; gap:8px; align-items:flex-start; background:rgba(37,99,235,.05); border:1px solid rgba(37,99,235,.18); border-radius:8px; padding:9px 12px; margin-top:10px; }
     .ct-meet-info p { font-size:12px; color:#4a5568; margin:0; line-height:1.5; }
     .ct-foot { background:#162843; padding:22px 24px; text-align:center; font-size:12.5px; color:rgba(255,255,255,.55); }
     .ct-foot a { color:rgba(255,255,255,.75); text-decoration:none; margin:0 10px; }
-    .ct-foot a:hover { color:#00B894; }
+    .ct-foot a:hover { color:#0EA5E9; }
   </style>
 </head>
 <body>
@@ -76,7 +76,7 @@
   <header class="ct-top">
     <a href="index.html" class="ct-brand" aria-label="AlignData — inicio">
       <svg width="32" height="32" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <defs><linearGradient id="ct-ga" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#2563EB"/><stop offset="100%" stop-color="#00B894"/></linearGradient></defs>
+        <defs><linearGradient id="ct-ga" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#2563EB"/><stop offset="100%" stop-color="#0EA5E9"/></linearGradient></defs>
         <rect width="300" height="300" rx="60" fill="#0F1E38"/>
         <circle cx="150" cy="138" r="98" fill="rgba(30,58,110,0.8)"/>
         <circle cx="150" cy="138" r="98" fill="none" stroke="url(#ct-ga)" stroke-width="2.5"/>
@@ -115,7 +115,7 @@
             <div class="ct-info-icon"><i class="bi bi-linkedin" aria-hidden="true"></i></div>
             <div>
               <div class="ct-info-label">LinkedIn</div>
-              <div class="ct-info-val"><a href="https://www.linkedin.com/company/aligndata-protect/" target="_blank" rel="noopener" style="color:#007a63;">AlignData Protect</a></div>
+              <div class="ct-info-val"><a href="https://www.linkedin.com/company/aligndata-protect/" target="_blank" rel="noopener" style="color:#0B57C8;">AlignData Protect</a></div>
             </div>
           </div>
           <div class="ct-info-item">
@@ -143,7 +143,7 @@
                 <p class="ct-meet-sub">30 min · Google Meet · Con el equipo AlignData</p>
               </div>
               <a href="https://calendar.app.google/6MXvAUtuqaxMHwdg7" target="_blank" rel="noopener" class="ct-meet-btn">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00B894" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0EA5E9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
                 Ver disponibilidad →
               </a>
             </div>

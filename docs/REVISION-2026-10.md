@@ -11,13 +11,13 @@ Revisión completa de diseño, contenido y deuda técnica de aligndata.cl (6-oct
 | Parte legal | Se quitó a Matías (card, foto, correo, carrusel de contacto). La card pasó a **"Asesoría Legal"** genérica, sin nombre ni foto, "incorporada según el alcance de cada proyecto". Cuando haya una persona, basta editar esa card (`index.html`, sección `#equipo`). |
 | "Diagnóstico gratuito" | Se separó el nombre: **Autodiagnóstico gratuito** (cuestionario online) vs. **D360°** (servicio de pago). Contacto ofrece una *reunión inicial sin costo* (supuesto: confirmar que es correcto). |
 | Horas internas | Se quitaron del stepper las horas por paquete ("31–51 h", etc.) porque permitían calcular la tarifa por hora. Reversible: están en el historial de git. |
-| Derechos del titular | "Cancelación" pasó a **"supresión"** y se agregó el bloqueo temporal (6 derechos). El nombre comercial "Portal ARCOP" se mantiene. |
+| Derechos del titular | "Cancelación" pasó a **"supresión"**. Tras contrastar con el texto oficial (ver sección 3) el sitio dice **6 derechos**, los que enumera el art. 4 (acceso, rectificación, supresión, oposición, portabilidad y bloqueo). Las decisiones automatizadas (art. 8 bis) se explican dentro de la oposición, no como un séptimo derecho. El nombre comercial "Portal ARCOP" se mantiene. |
 
 ## 2. Cambios aplicados
 
 **Contenido**
 - Una sola cifra de multas en todo el sitio: leves hasta 5.000 UTM, graves hasta 10.000, gravísimas hasta 20.000 (≈ $1.434 millones con UTM de $71.700). Antes había 4 versiones distintas.
-- Se retiraron afirmaciones sin respaldo: "15 días hábiles" como plazo legal, "Art. 27", numeración de artículos, "ISO 27701 ready/certificación", "representación formal ante la APDP", "Producto principal" duplicado, dominios `portal.`/`panel.` que no existen.
+- Se retiraron afirmaciones sin respaldo: "15 días hábiles" como plazo legal (el plazo real es de 30 días corridos, art. 11), "Art. 27", numeración de artículos, "ISO 27701 ready/certificación", "representación formal ante la APDP", "Producto principal" duplicado, dominios `portal.`/`panel.` que no existen.
 - Una sola escala de madurez (0–4) en todo el sitio.
 - Mapa: los países sin ficha ya no dicen "sin ley específica" sino "sin datos en este mapa"; búsqueda en español; México corregido (INAI disuelto en 2025); se quitó la leyenda "parcialmente adecuado" (sin uso).
 - Autodiagnóstico: las brechas ahora se calculan con las respuestas reales (antes eran 4 textos fijos "bloqueados" que aparecían incluso con puntaje perfecto).
@@ -48,18 +48,18 @@ Revisión completa de diseño, contenido y deuda técnica de aligndata.cl (6-oct
 
 ## 3. Pendiente de validar con asesoría legal (cuando exista)
 
-> No se pudo leer el texto oficial (BCN respondió 401); lo siguiente se apoyó en estudios jurídicos y prensa. Revisar antes de promocionar el sitio.
+> **Verificado contra el texto oficial (7-oct-2026).** El texto íntegro de la Ley 21.719 (42 págs.) se obtuvo de la BCN, versión vigente al 1-dic-2026 (`leychile.cl`, `idNorma=1209272`). Los puntos 1 a 5 ya no son supuestos: cada afirmación del sitio cita su artículo. Falta solo la revisión final de una persona abogada antes de promocionar.
 
-1. **Multas**: tramos 5.000 / 10.000 / 20.000 UTM, regla de reincidencia (hasta triplicar) y tope por porcentaje de ingresos (se menciona sin cifra). Ejemplos de infracciones por tramo en `multas-ley-21719.html` (orientativos).
-2. **Plazos de respuesta** a solicitudes de los titulares: el sitio ya no da un número; confirmar cuál es y si conviene publicarlo.
-3. **Derechos**: confirmar la lista (acceso, rectificación, supresión, oposición, portabilidad y bloqueo temporal) y la gratuidad.
-4. **DPO / delegado**: si es obligatorio en algún caso (hoy se dice "la ley contempla la figura" y se recomienda designarlo) y si "punto de contacto con la APDP" es una descripción correcta del servicio.
-5. **Gradualidad para empresas de menor tamaño** (hoy "cierta gradualidad en la fiscalización").
+1. **Multas** ✅ Art. 35: leves hasta 5.000 UTM (o amonestación escrita), graves hasta 10.000, gravísimas hasta 20.000. Reincidencia (art. 36: dos o más sanciones en 30 meses): hasta 3 veces; en empresas que no son de menor tamaño y reinciden en graves/gravísimas, el mayor entre ese monto y el 2% / 4% de los ingresos anuales. Los ejemplos por tramo ahora salen de los arts. 34 bis, 34 ter y 34 quáter; los criterios, de los arts. 36 y 37.
+2. **Plazos de respuesta** ✅ Art. 11: **30 días corridos**, prorrogables una sola vez por otros 30. (El "15 días hábiles" que se había retirado era incorrecto.) Reclamo ante la Agencia: art. 41, dentro de 30 días hábiles desde la respuesta negativa o el vencimiento del plazo.
+3. **Derechos** ✅ El art. 4 enumera **seis** (y el art. 34 quáter i), que sanciona su incumplimiento, también). El art. 8 bis (decisiones automatizadas) no se titula "Derecho de…" como los otros seis y va junto a la oposición; por eso no se cuenta aparte. Costos: solo directos y solo si acceso o portabilidad se piden más de una vez por trimestre (art. 10).
+4. **DPO / delegado** ✅ Es **voluntario** (art. 50); en micro, pequeñas y medianas empresas puede asumirlo el dueño. Es un elemento del modelo de prevención (art. 49), certificable por la Agencia (art. 51) y atenuante (art. 36 N° 5). Pendiente: confirmar que "punto de contacto con la Agencia" describe bien el servicio comercial.
+5. **Gradualidad para empresas de menor tamaño** ✅ Art. sexto transitorio: durante los primeros 12 meses de vigencia la Agencia **puede** aplicar amonestación por escrito en lugar de multa. Además, estándares de información y seguridad diferenciados por tamaño (art. 14 septies).
 6. **Transferencias internacionales**: número de artículo (se retiró) y alcance de la afirmación "sin transferencia internacional".
 7. **Política de privacidad**: es un borrador genérico. Falta el **RUT** y el domicilio completo de PrivaData SpA, el plazo de conservación concreto y confirmar las bases de licitud.
 8. **Mapa**: México (autoridad tras la disolución del INAI) y Brasil (estado de la adecuación UE; hoy sin afirmación).
 9. **Afirmaciones comerciales**: "alineado a ISO/IEC 27701" (no es certificación), "Datos en Chile — GCP Santiago" y "reCAPTCHA v3" (son del producto; verificar que siguen siendo ciertas).
-10. Enlace de la ley en BCN: `idNorma=1209272` (corresponde a la Ley 21.719 según búsquedas; BCN no abrió desde las herramientas).
+10. Enlace de la ley en BCN: `idNorma=1209272` ✅ confirmado: es la Ley 21.719.
 
 ## 4. Pendiente técnico / operativo
 

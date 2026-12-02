@@ -20,8 +20,8 @@
       title: 'D360° Evalúa',
       desc: 'Análisis profundo de sistemas, silos de datos, contratos con terceros y DPIA preliminar. Incluye todo lo del Inicia más el inventario completo de tratamientos, el mapeo de flujos y una hoja de ruta técnica priorizada.',
       chips: ['DPIA preliminar', 'Inventario de sistemas', 'Contratos con terceros'],
-      color: '#00B894', bg: 'rgba(0,184,148,0.15)',
-      icon: '<svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="5" y="3" width="22" height="26" rx="3" stroke="#00B894" stroke-width="2"/><line x1="10" y1="11" x2="22" y2="11" stroke="#00B894" stroke-width="1.5" stroke-linecap="round"/><line x1="10" y1="16" x2="22" y2="16" stroke="#00B894" stroke-width="1.5" stroke-linecap="round"/><line x1="10" y1="21" x2="16" y2="21" stroke="#00B894" stroke-width="1.5" stroke-linecap="round"/></svg>',
+      color: '#0EA5E9', bg: 'rgba(14,165,233,0.15)',
+      icon: '<svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="5" y="3" width="22" height="26" rx="3" stroke="#0EA5E9" stroke-width="2"/><line x1="10" y1="11" x2="22" y2="11" stroke="#0EA5E9" stroke-width="1.5" stroke-linecap="round"/><line x1="10" y1="16" x2="22" y2="16" stroke="#0EA5E9" stroke-width="1.5" stroke-linecap="round"/><line x1="10" y1="21" x2="16" y2="21" stroke="#0EA5E9" stroke-width="1.5" stroke-linecap="round"/></svg>',
       fill: '42%'
     },
     {

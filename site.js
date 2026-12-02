@@ -127,7 +127,7 @@
       var slides = $$('[data-slider-track] > *', root);
       var label = root.querySelector('[data-slider-label]');
       var dotsEl = root.querySelector('[data-slider-dots]');
-      var color = root.getAttribute('data-slider-color') || '#00B894';
+      var color = root.getAttribute('data-slider-color') || '#0EA5E9';
       var cur = 0;
       var dots = slides.map(function (s, i) {
         var b = document.createElement('button');
