@@ -5,10 +5,9 @@
    (El HTML conserva el último valor conocido como respaldo sin JavaScript.)
    ═══════════════════════════════════════════════ */
 window.AD_CONFIG = {
-  // Fecha de entrada en vigor vigente según la ley (zona horaria de Chile continental, verano)
-  lawDate: '2026-12-01T00:00:00-03:00',
-  // Mientras exista un proyecto de postergación en trámite, se muestra el aviso en la home.
-  // Poner en false cuando el proyecto se archive o la ley se publique con la nueva fecha.
+  // Fecha de entrada en vigor según la Ley 21.855 (publicada el 23-11-2026): 15 de octubre de 2027. Zona horaria de Chile continental, verano.
+  lawDate: '2027-10-15T00:00:00-03:00',
+  // Muestra el aviso sobre la postergación (Ley 21.855). Poner en false cuando ya no haga falta explicarla.
   showPostponementNotice: true,
 
   // Valores de referencia para convertir a pesos (actualizar cada tanto)
