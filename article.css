@@ -91,7 +91,7 @@ li { margin-bottom:8px; }
 
 /* Logo AlignData Protect™ (mismo diseño que el sitio principal) */
 .ad-lockup { display:inline-flex; align-items:center; gap:10px; --lk-ink:#fff; --lk-line:rgba(255,255,255,.3); --lk-ad:#60A5FA; }
-.ad-mark { width:40px; height:40px; flex:none; }
+.ad-mark { width:40px; height:40px; flex:none; object-fit:contain; background:#fff; border-radius:50%; padding:2px; }
 .ad-lockup--compacto .ad-mark { width:34px; height:34px; }
 .ad-mark-ad { font-family:'DM Sans',sans-serif; font-weight:800; font-size:38px; letter-spacing:-3px; fill:var(--lk-ad); }
 .ad-lockup-text { display:flex; flex-direction:column; gap:2px; padding-left:10px; border-left:1.5px solid var(--lk-line); line-height:1; }

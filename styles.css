@@ -1620,8 +1620,9 @@ body {
 
 /* ── Logo AlignData Protect™ (anillo AD + nombre) ── */
 .ad-lockup { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; --lk-ink: #fff; --lk-line: rgba(255,255,255,0.3); --lk-ad: #60A5FA; }
+.ad-lockup--light .ad-mark { background: transparent; padding: 0; }
 .ad-lockup--light { --lk-ink: var(--ad-navy); --lk-line: rgba(11,33,71,0.3); --lk-ad: var(--ad-blue); }
-.ad-mark { width: 46px; height: 46px; flex: none; }
+.ad-mark { width: 46px; height: 46px; flex: none; object-fit: contain; background: #fff; border-radius: 50%; padding: 2px; }
 .ad-mark-ad { font-family: var(--ad-font-main, 'DM Sans', sans-serif); font-weight: 800; font-size: 38px; letter-spacing: -3px; fill: var(--lk-ad); }
 .ad-lockup-text { display: flex; flex-direction: column; justify-content: center; gap: 2px; padding-left: 12px; border-left: 1.5px solid var(--lk-line); line-height: 1; }
 .ad-lockup-name { font-weight: 700; font-size: 21px; letter-spacing: -0.5px; color: var(--lk-ink); }
